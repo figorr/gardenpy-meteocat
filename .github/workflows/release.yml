@@ -95,7 +95,7 @@ jobs:
           path: dist
 
       # Published via Trusted Publishing (OIDC); registered on PyPI for
-      # github.com/figorr/gardenpy, workflow release.yml, project gardenpy-meteocat.
+      # github.com/figorr/gardenpy-meteocat, workflow release.yml, project gardenpy-meteocat.
       - name: Publish package distributions to PyPI
         uses: pypa/gh-action-pypi-publish@release/v1
         with:

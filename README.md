@@ -79,7 +79,7 @@ Requisitos previos:
 - La publicación en PyPI usa **Trusted Publishing** (OIDC, sin tokens). El *trusted
   publisher* debe registrarse una vez en
   https://pypi.org/manage/account/publishing/ para el proyecto `gardenpy-meteocat`
-  con `figorr/gardenpy` y el workflow `release.yml`; la primera publicación crea el
+  con `figorr/gardenpy-meteocat` y el workflow `release.yml`; la primera publicación crea el
   proyecto en PyPI.
 - `pytest` se ejecuta en CI; los ficheros de validación en `tests/files/` deben
   estar incluidos en el repositorio para que el test contra los datos oficiales

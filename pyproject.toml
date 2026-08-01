@@ -21,9 +21,9 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/figorr/gardenpy"
-Repository = "https://github.com/figorr/gardenpy.git"
-"Issues" = "https://github.com/figorr/gardenpy/issues"
+Homepage = "https://github.com/figorr/gardenpy-meteocat"
+Repository = "https://github.com/figorr/gardenpy-meteocat.git"
+"Issues" = "https://github.com/figorr/gardenpy-meteocat/issues"
 
 [project.optional-dependencies]
 test = ["pytest>=7.0"]
