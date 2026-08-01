@@ -2,6 +2,14 @@
 
 <!-- version list -->
 
+## v1.0.2 (2026-08-01)
+
+### Bug Fixes
+
+- Rename distribution to gardenpy-meteocat to avoid PyPI name collision
+  ([`8be7cb5`](https://github.com/figorr/gardenpy/commit/8be7cb54af4672c666458a4462d8c816775ccedc))
+
+
 ## v1.0.1 (2026-08-01)
 
 ### Bug Fixes

@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "gardenpy-meteocat"
-version = "1.0.1"
+version = "1.0.2"
 description = "Reference evapotranspiration (ETo) calculations from Meteocat station data"
 readme = "README.md"
 authors = [{ name = "figorr", email = "jdcuartero@yahoo.es" }]
