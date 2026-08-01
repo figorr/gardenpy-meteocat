@@ -10,6 +10,7 @@ Los valores de referencia corresponden a los ejemplos resueltos de la FAO-56:
 import pytest
 
 from gardenpy.eto import (
+    Evapotranspiration,
     actual_vapor_pressure,
     distribute_daily_eto_hourly,
     estimated_solar_radiation,
@@ -117,3 +118,27 @@ def test_distribute_daily_eto_hourly_polar_night():
     # En el polo norte en invierno (J=350) no hay horas de sol: todo cero
     weights = distribute_daily_eto_hourly(4.0, 75.0, 350, 0.0)
     assert sum(weights.values()) == 0.0
+
+
+def test_hourly_fallback_assigns_per_hour_timestamps():
+    # Sin datos horarios de viento/humedad/radiacion se usa el camino de
+    # distribucion diaria: cada lectura debe llevar el timestamp de su hora.
+    station = [
+        {
+            "codi": "D3",
+            "variables": [
+                {
+                    "codi": 32,
+                    "lectures": [
+                        {"data": "2024-12-07T00:00Z", "valor": 12.0, "baseHoraria": "SH"},
+                        {"data": "2024-12-07T12:00Z", "valor": 18.0, "baseHoraria": "SH"},
+                    ],
+                }
+            ],
+        }
+    ]
+    result = Evapotranspiration(41.38197, 1.93564, 252).hourly(station)
+    assert result["lectures"]
+    for hour, lecture in enumerate(result["lectures"]):
+        assert lecture["data"] == f"2024-12-07T{hour:02d}:00Z", lecture["data"]
+    assert result["eto_daily_mm"] >= 0

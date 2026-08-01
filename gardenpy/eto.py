@@ -417,7 +417,7 @@ class Evapotranspiration:
             )
             lectures = [
                 {
-                    "data": ref_date.strftime("%Y-%m-%dT%H:%MZ"),
+                    "data": f"{ref_date.isoformat()}T{h:02d}:00Z",
                     "valor": round(weights.get(h, 0.0), 2),
                     "baseHoraria": "HO",
                 }
