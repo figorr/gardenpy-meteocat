@@ -2,6 +2,19 @@
 
 <!-- version list -->
 
+## v1.1.0 (2026-08-01)
+
+### Continuous Integration
+
+- Use trusted publishing for PyPI and upgrade GitHub Actions
+  ([`caf0ad7`](https://github.com/figorr/gardenpy/commit/caf0ad7954b910070d2050a373ae30f04012a0e0))
+
+### Features
+
+- Rename import package to gardenpy_meteocat to avoid namespace collision
+  ([`450d724`](https://github.com/figorr/gardenpy/commit/450d724b6d9304095c2783ebae2afe3dd062085f))
+
+
 ## v1.0.2 (2026-08-01)
 
 ### Bug Fixes
