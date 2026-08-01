@@ -2,104 +2,110 @@
     "codi": 6006,
     "lectures": [
         {
-            "data": "2026-07-31T00:00Z",
+            "data": "2026-08-01T00:00Z",
             "valor": 0,
             "estat": " ",
             "baseHoraria": "HO"
         },
         {
-            "data": "2026-07-31T01:00Z",
+            "data": "2026-08-01T01:00Z",
             "valor": 0,
             "estat": " ",
             "baseHoraria": "HO"
         },
         {
-            "data": "2026-07-31T02:00Z",
+            "data": "2026-08-01T02:00Z",
             "valor": 0,
             "estat": " ",
             "baseHoraria": "HO"
         },
         {
-            "data": "2026-07-31T03:00Z",
+            "data": "2026-08-01T03:00Z",
             "valor": 0,
             "estat": " ",
             "baseHoraria": "HO"
         },
         {
-            "data": "2026-07-31T04:00Z",
+            "data": "2026-08-01T04:00Z",
             "valor": 0,
             "estat": " ",
             "baseHoraria": "HO"
         },
         {
-            "data": "2026-07-31T05:00Z",
-            "valor": 0.01,
+            "data": "2026-08-01T05:00Z",
+            "valor": 0.02,
             "estat": " ",
             "baseHoraria": "HO"
         },
         {
-            "data": "2026-07-31T06:00Z",
-            "valor": 0.13,
+            "data": "2026-08-01T06:00Z",
+            "valor": 0.09,
             "estat": " ",
             "baseHoraria": "HO"
         },
         {
-            "data": "2026-07-31T07:00Z",
-            "valor": 0.29,
+            "data": "2026-08-01T07:00Z",
+            "valor": 0.14,
             "estat": " ",
             "baseHoraria": "HO"
         },
         {
-            "data": "2026-07-31T08:00Z",
-            "valor": 0.38,
+            "data": "2026-08-01T08:00Z",
+            "valor": 0.26,
             "estat": " ",
             "baseHoraria": "HO"
         },
         {
-            "data": "2026-07-31T09:00Z",
-            "valor": 0.49,
+            "data": "2026-08-01T09:00Z",
+            "valor": 0.26,
             "estat": " ",
             "baseHoraria": "HO"
         },
         {
-            "data": "2026-07-31T10:00Z",
-            "valor": 0.66,
+            "data": "2026-08-01T10:00Z",
+            "valor": 0.31,
             "estat": " ",
             "baseHoraria": "HO"
         },
         {
-            "data": "2026-07-31T11:00Z",
-            "valor": 0.73,
+            "data": "2026-08-01T11:00Z",
+            "valor": 0.44,
             "estat": " ",
             "baseHoraria": "HO"
         },
         {
-            "data": "2026-07-31T12:00Z",
-            "valor": 0.74,
+            "data": "2026-08-01T12:00Z",
+            "valor": 0.44,
             "estat": " ",
             "baseHoraria": "HO"
         },
         {
-            "data": "2026-07-31T13:00Z",
-            "valor": 0.7,
+            "data": "2026-08-01T13:00Z",
+            "valor": 0.48,
             "estat": " ",
             "baseHoraria": "HO"
         },
         {
-            "data": "2026-07-31T14:00Z",
-            "valor": 0.63,
+            "data": "2026-08-01T14:00Z",
+            "valor": 0.41,
             "estat": " ",
             "baseHoraria": "HO"
         },
         {
-            "data": "2026-07-31T15:00Z",
-            "valor": 0.5,
+            "data": "2026-08-01T15:00Z",
+            "valor": 0.25,
             "estat": " ",
             "baseHoraria": "HO"
         },
         {
-            "data": "2026-07-31T16:00Z",
-            "valor": 0.21,
+            "data": "2026-08-01T16:00Z",
+            "valor": 0.17,
+            "estat": " ",
+            "baseHoraria": "HO"
+        },
+        {
+            "data": "2026-08-01T17:00Z",
+            "valor": 0.16,
             "estat": " ",
             "baseHoraria": "HO"
         }
