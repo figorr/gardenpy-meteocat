@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gardenpy"
+version = "1.0.0"
+description = "Reference evapotranspiration (ETo) calculations from Meteocat station data"
+readme = "README.md"
+authors = [{ name = "figorr", email = "jdcuartero@yahoo.es" }]
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+keywords = ["evapotranspiration", "eto", "fao-56", "penman-monteith", "meteocat", "home-assistant", "irrigation"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "License :: OSI Approved :: Apache Software License",
+    "Operating System :: OS Independent",
+    "Topic :: Scientific/Engineering :: Hydrology",
+]
+
+[project.urls]
+Homepage = "https://github.com/figorr/gardenpy"
+Repository = "https://github.com/figorr/gardenpy.git"
+"Issues" = "https://github.com/figorr/gardenpy/issues"
+
+[project.optional-dependencies]
+test = ["pytest>=7.0"]
+
+[tool.setuptools]
+packages = ["gardenpy"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.semantic_release]
+build_command = "pip install build && python -m build"
+version_toml = ["pyproject.toml:project.version"]
+version_variables = ["gardenpy/version.py:__version__"]
