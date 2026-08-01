@@ -29,7 +29,7 @@ Repository = "https://github.com/figorr/gardenpy.git"
 test = ["pytest>=7.0"]
 
 [tool.setuptools]
-packages = ["gardenpy"]
+packages = ["gardenpy_meteocat"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
@@ -37,4 +37,4 @@ testpaths = ["tests"]
 [tool.semantic_release]
 build_command = "pip install build && python -m build"
 version_toml = ["pyproject.toml:project.version"]
-version_variables = ["gardenpy/version.py:__version__"]
+version_variables = ["gardenpy_meteocat/version.py:__version__"]

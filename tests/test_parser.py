@@ -1,4 +1,4 @@
-"""Tests del parser y de la clase Evapotranspiration (gardenpy).
+﻿"""Tests del parser y de la clase Evapotranspiration (gardenpy).
 
 Incluye una validación end-to-end con datos reales de la estación D3
 (Vallirana) si está disponible el fichero de datos en disco.
@@ -10,8 +10,8 @@ import os
 
 import pytest
 
-from gardenpy import Evapotranspiration
-from gardenpy.parser import (
+from gardenpy_meteocat import Evapotranspiration
+from gardenpy_meteocat.parser import (
     DailyInputs,
     _pick_series,
     _solar_radiation_daily,
@@ -21,7 +21,7 @@ from gardenpy.parser import (
     parse_station_data,
     reference_date,
 )
-from gardenpy.solar import day_of_year
+from gardenpy_meteocat.solar import day_of_year
 
 
 STATION_INFO = {"latitud": 41.38197, "longitud": 1.93564, "altitud": 252}

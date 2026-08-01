@@ -8,7 +8,7 @@ For more details about this package, please refer to the documentation at
 https://github.com/figorr/gardenpy
 """
 
-# gardenpy/__init__.py
+# gardenpy_meteocat/__init__.py
 from .version import __version__
 from .eto import (
     Evapotranspiration,

@@ -27,7 +27,7 @@ pip install gardenpy-meteocat
 ## Quick start
 
 ```python
-from gardenpy import Evapotranspiration
+from gardenpy_meteocat import Evapotranspiration
 
 eto = Evapotranspiration(latitude=41.38197, longitude=1.93564, elevation=252)
 

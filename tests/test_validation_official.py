@@ -1,4 +1,4 @@
-"""Validación contra los datos oficiales de la API de Meteocat.
+﻿"""Validación contra los datos oficiales de la API de Meteocat.
 
 Usa los ficheros ``tests/files/station_d3_data.json`` y ``tests/files/eto_D3.json``
 (estación D3, Vallirana, 2026-07-31). La API oficial de la variable 6006 es la
@@ -13,8 +13,8 @@ import os
 
 import pytest
 
-from gardenpy import Evapotranspiration
-from gardenpy.parser import parse_station_data
+from gardenpy_meteocat import Evapotranspiration
+from gardenpy_meteocat.parser import parse_station_data
 
 
 TESTS_FILES = os.path.join(os.path.dirname(__file__), "files")

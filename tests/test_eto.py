@@ -1,4 +1,4 @@
-"""Tests del cálculo de ETo (gardenpy.eto).
+﻿"""Tests del cálculo de ETo (gardenpy.eto).
 
 Los valores de referencia corresponden a los ejemplos resueltos de la FAO-56:
 
@@ -9,7 +9,7 @@ Los valores de referencia corresponden a los ejemplos resueltos de la FAO-56:
 
 import pytest
 
-from gardenpy.eto import (
+from gardenpy_meteocat.eto import (
     Evapotranspiration,
     actual_vapor_pressure,
     distribute_daily_eto_hourly,
@@ -22,7 +22,7 @@ from gardenpy.eto import (
     slope_vapor_pressure_curve,
     wind_height_adjustment,
 )
-from gardenpy.solar import extraterrestrial_radiation
+from gardenpy_meteocat.solar import extraterrestrial_radiation
 
 # Datos del ejemplo 19 de la FAO-56 (horario)
 LAT19, ELEV19, JDAY19 = 16.22, 8.0, 274
@@ -97,7 +97,7 @@ def test_estimated_solar_radiation():
 
 
 def test_distribute_daily_eto_hourly_conserves_total():
-    from gardenpy.solar import day_length_seconds
+    from gardenpy_meteocat.solar import day_length_seconds
 
     eto_daily = 5.0
     weights = distribute_daily_eto_hourly(eto_daily, 41.38197, 342, 1.93564)

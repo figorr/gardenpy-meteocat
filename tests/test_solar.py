@@ -1,4 +1,4 @@
-"""Tests de la geometría solar y radiación (gardenpy.solar).
+﻿"""Tests de la geometría solar y radiación (gardenpy.solar).
 
 Los valores de referencia provienen de los ejemplos resueltos de la FAO-56
 (Chapters 3 y 4) y de validación cruzada con la librería independiente pyet
@@ -10,7 +10,7 @@ import math
 
 import pytest
 
-from gardenpy.solar import (
+from gardenpy_meteocat.solar import (
     clear_sky_radiation,
     daylight_hours,
     day_of_year,
@@ -99,6 +99,6 @@ def test_hourly_extraterrestrial_radiation_example_19():
 
 
 def test_day_length_seconds():
-    from gardenpy.solar import day_length_seconds
+    from gardenpy_meteocat.solar import day_length_seconds
 
     assert day_length_seconds(50.8, 246) == pytest.approx(13.1303 * 3600, abs=1)
