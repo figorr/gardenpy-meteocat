@@ -76,9 +76,11 @@ automático (aunque no dispara el workflow, que solo reacciona a push a `master`
 
 Requisitos previos:
 
-- Añade en GitHub el secret `PYPI_API_TOKEN` con un token de PyPI (scope al
-  proyecto `gardenpy-meteocat` o a toda la cuenta) que se crea en
-  https://pypi.org/manage/account/token/.
+- La publicación en PyPI usa **Trusted Publishing** (OIDC, sin tokens). El *trusted
+  publisher* debe registrarse una vez en
+  https://pypi.org/manage/account/publishing/ para el proyecto `gardenpy-meteocat`
+  con `figorr/gardenpy` y el workflow `release.yml`; la primera publicación crea el
+  proyecto en PyPI.
 - `pytest` se ejecuta en CI; los ficheros de validación en `tests/files/` deben
   estar incluidos en el repositorio para que el test contra los datos oficiales
   se ejecute (si no están, ese test se omite).

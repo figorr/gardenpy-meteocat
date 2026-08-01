@@ -27,7 +27,7 @@ jobs:
       # while the workflow was running, which prevents accidentally releasing un-evaluated
       # changes.
       - name: Setup | Checkout Repository on Release Branch
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           ref: ${{ github.ref_name }}
 
@@ -36,7 +36,7 @@ jobs:
           git reset --hard ${{ github.sha }}
 
       - name: Test | Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
           python-version: "3.x"
 
@@ -63,7 +63,7 @@ jobs:
           tag: ${{ steps.release.outputs.tag }}
 
       - name: Upload | Distribution Artifacts
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         if: steps.release.outputs.released == 'true'
         with:
           name: distribution-artifacts
@@ -84,20 +84,21 @@ jobs:
 
     permissions:
       contents: read
+      id-token: write
 
     steps:
       - name: Setup | Download Build Artifacts
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         id: artifact-download
         with:
           name: distribution-artifacts
           path: dist
 
-      # Published via an API token scoped to the gardenpy-meteocat project.
+      # Published via Trusted Publishing (OIDC); registered on PyPI for
+      # github.com/figorr/gardenpy, workflow release.yml, project gardenpy-meteocat.
       - name: Publish package distributions to PyPI
         uses: pypa/gh-action-pypi-publish@release/v1
         with:
           packages-dir: dist
-          password: ${{ secrets.PYPI_API_TOKEN }}
           print-hash: true
           verbose: true
