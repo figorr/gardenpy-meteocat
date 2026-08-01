@@ -93,7 +93,7 @@ jobs:
           name: distribution-artifacts
           path: dist
 
-      # Published via an API token scoped to the gardenpy project.
+      # Published via an API token scoped to the gardenpy-meteocat project.
       - name: Publish package distributions to PyPI
         uses: pypa/gh-action-pypi-publish@release/v1
         with:

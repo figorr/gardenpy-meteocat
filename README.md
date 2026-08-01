@@ -1,11 +1,11 @@
-# gardenpy
+# gardenpy-meteocat
 
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
-![Version](https://img.shields.io/pypi/v/gardenpy)
+[![PyPI version](https://img.shields.io/pypi/v/gardenpy-meteocat)](https://pypi.org/project/gardenpy-meteocat/)
 
 Reference evapotranspiration (ETo) calculations from Meteocat station data for the Meteocat Home Assistant integration.
 
-**gardenpy** is a Python library that computes the reference evapotranspiration (ETo) locally from the weather data already fetched by the Meteocat Home Assistant integration, following the FAO-56 methodology. This avoids calling the Meteocat XEMA API for the ETo variable (6006), saving quota.
+**gardenpy-meteocat** is a Python library that computes the reference evapotranspiration (ETo) locally from the weather data already fetched by the Meteocat Home Assistant integration, following the FAO-56 methodology. This avoids calling the Meteocat XEMA API for the ETo variable (6006), saving quota.
 
 ## Features
 
@@ -21,7 +21,7 @@ Reference evapotranspiration (ETo) calculations from Meteocat station data for t
 ## Installation
 
 ```bash
-pip install gardenpy
+pip install gardenpy-meteocat
 ```
 
 ## Quick start
@@ -76,8 +76,9 @@ automático (aunque no dispara el workflow, que solo reacciona a push a `master`
 
 Requisitos previos:
 
-- Añade en GitHub el secret `PYPI_API_TOKEN` con un token de PyPI con scope al
-  proyecto `gardenpy` (se crea en https://pypi.org/manage/account/token/).
+- Añade en GitHub el secret `PYPI_API_TOKEN` con un token de PyPI (scope al
+  proyecto `gardenpy-meteocat` o a toda la cuenta) que se crea en
+  https://pypi.org/manage/account/token/.
 - `pytest` se ejecuta en CI; los ficheros de validación en `tests/files/` deben
   estar incluidos en el repositorio para que el test contra los datos oficiales
   se ejecute (si no están, ese test se omite).
