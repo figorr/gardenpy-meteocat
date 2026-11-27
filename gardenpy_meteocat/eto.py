@@ -234,6 +234,10 @@ class Evapotranspiration:
 
     Consume el mismo JSON devuelto por ``MeteocatStationData.get_station_data``
     para no realizar llamadas adicionales a la API de Meteocat.
+
+    All timestamps are interpreted as UTC and the daily aggregates use the UTC
+    day. Callers that need a local-day total should group the hourly lectures
+    in their own timezone.
     """
 
     def __init__(self, latitude, longitude, elevation=0.0):
@@ -313,6 +317,7 @@ class Evapotranspiration:
 
         Returns:
             dict con ``date``, ``method``, ``eto_mm`` e ``inputs``.
+            ``date`` is the UTC date derived from the station readings.
         """
         parsed = parse_station_data(station_data)
         inputs = daily_inputs(parsed)
@@ -354,7 +359,9 @@ class Evapotranspiration:
             date (date|None): Fecha de referencia; si es None se deduce de los datos.
 
         Returns:
-            dict con ``date``, ``method``, ``eto_daily_mm``, ``codi`` y ``lectures``.
+            dict con ``date``, ``method``, ``eto_daily_mm``, ``codi`` y
+            ``lectures``. ``eto_daily_mm`` is the sum of the hourly values
+            available for the UTC day, not a local-day total.
         """
         parsed = parse_station_data(station_data)
         ref_date = reference_date(parsed, date)

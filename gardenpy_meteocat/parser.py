@@ -252,6 +252,7 @@ def daily_inputs(parsed) -> DailyInputs:
 
 
 def reference_date(parsed, date=None) -> Optional[datetime.date]:
+    """Return the reference date, which is a UTC date when deduced from data."""
     """Determina la fecha de referencia a partir de los datos o de un valor dado."""
     for series in parsed.values():
         for timestamp, _ in series:

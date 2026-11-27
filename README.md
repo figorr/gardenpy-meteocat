@@ -38,6 +38,14 @@ hourly = eto.hourly(station_data)    # -> {"date", "method", "eto_daily_mm", "co
 
 The `hourly()` result matches the structure of the Meteocat API variable 6006, allowing it to replace the API call without consuming XEMA quota.
 
+### Time zones
+
+Meteocat station readings are UTC. `gardenpy-meteocat` keeps that convention: the
+`date` field is the UTC date of the readings and `eto_daily_mm` is the sum of the
+hourly values available for that UTC day. It is not a local-day total. If you need
+a local-day aggregate, group the `lectures` by local date in your own timezone
+(for example, `Europe/Madrid`).
+
 ## Methods
 
 - `penman_monteith_daily(tmax, tmin, rh_max, rh_min, u2, rs, latitude, jday, elevation)`
